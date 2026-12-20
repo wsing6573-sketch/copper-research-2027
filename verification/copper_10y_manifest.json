@@ -1,0 +1,141 @@
+{
+  "fetched_at": "2026-12-20 21:22:11",
+  "yahoo": {
+    "ok": {
+      "HG=F": {
+        "label": "COMEX铜连续",
+        "file": "/Users/xing/Projects/copper-research-2027/verification/history_10y/HG_F.csv",
+        "rows": 3009,
+        "start": "2015-01-02",
+        "end": "2026-12-18",
+        "last_close": 5.45
+      },
+      "DX-Y.NYB": {
+        "label": "美元指数DXY",
+        "file": "/Users/xing/Projects/copper-research-2027/verification/history_10y/DX-Y.NYB.csv",
+        "rows": 3010,
+        "start": "2015-01-02",
+        "end": "2026-12-18",
+        "last_close": 106.29
+      },
+      "^TNX": {
+        "label": "美国10年期国债收益率",
+        "file": "/Users/xing/Projects/copper-research-2027/verification/history_10y/IDX_TNX.csv",
+        "rows": 3008,
+        "start": "2015-01-02",
+        "end": "2026-12-18",
+        "last_close": 4.979
+      },
+      "FCX": {
+        "label": "自由港迈克墨伦",
+        "file": "/Users/xing/Projects/copper-research-2027/verification/history_10y/FCX.csv",
+        "rows": 3009,
+        "start": "2015-01-02",
+        "end": "2026-12-18",
+        "last_close": 50.89
+      },
+      "SCCO": {
+        "label": "南方铜业",
+        "file": "/Users/xing/Projects/copper-research-2027/verification/history_10y/SCCO.csv",
+        "rows": 3009,
+        "start": "2015-01-02",
+        "end": "2026-12-18",
+        "last_close": 142.08
+      },
+      "COPX": {
+        "label": "全球铜矿股ETF",
+        "file": "/Users/xing/Projects/copper-research-2027/verification/history_10y/COPX.csv",
+        "rows": 3009,
+        "start": "2015-01-02",
+        "end": "2026-12-18",
+        "last_close": 60.99
+      },
+      "3993.HK": {
+        "label": "洛阳钼业H",
+        "file": "/Users/xing/Projects/copper-research-2027/verification/history_10y/3993.HK.csv",
+        "rows": 2948,
+        "start": "2015-01-02",
+        "end": "2026-12-18",
+        "last_close": 11.11
+      },
+      "2899.HK": {
+        "label": "紫金矿业H",
+        "file": "/Users/xing/Projects/copper-research-2027/verification/history_10y/2899.HK.csv",
+        "rows": 2948,
+        "start": "2015-01-02",
+        "end": "2026-12-18",
+        "last_close": 25.04
+      },
+      "0358.HK": {
+        "label": "江西铜业H",
+        "file": "/Users/xing/Projects/copper-research-2027/verification/history_10y/0358.HK.csv",
+        "rows": 2948,
+        "start": "2015-01-02",
+        "end": "2026-12-18",
+        "last_close": 19.71
+      },
+      "1208.HK": {
+        "label": "五矿资源H",
+        "file": "/Users/xing/Projects/copper-research-2027/verification/history_10y/1208.HK.csv",
+        "rows": 2948,
+        "start": "2015-01-02",
+        "end": "2026-12-18",
+        "last_close": 5.895
+      },
+      "601899.SS": {
+        "label": "紫金矿业A",
+        "file": "/Users/xing/Projects/copper-research-2027/verification/history_10y/601899.SS.csv",
+        "rows": 2905,
+        "start": "2015-01-05",
+        "end": "2026-12-18",
+        "last_close": 25.04
+      },
+      "603993.SS": {
+        "label": "洛阳钼业A",
+        "file": "/Users/xing/Projects/copper-research-2027/verification/history_10y/603993.SS.csv",
+        "rows": 2905,
+        "start": "2015-01-05",
+        "end": "2026-12-18",
+        "last_close": 12.53
+      },
+      "601168.SS": {
+        "label": "西部矿业A",
+        "file": "/Users/xing/Projects/copper-research-2027/verification/history_10y/601168.SS.csv",
+        "rows": 2905,
+        "start": "2015-01-05",
+        "end": "2026-12-18",
+        "last_close": 25.75
+      },
+      "603979.SS": {
+        "label": "金诚信A",
+        "file": "/Users/xing/Projects/copper-research-2027/verification/history_10y/603979.SS.csv",
+        "rows": 2787,
+        "start": "2015-06-30",
+        "end": "2026-12-18",
+        "last_close": 46.95
+      },
+      "000630.SZ": {
+        "label": "铜陵有色A",
+        "file": "/Users/xing/Projects/copper-research-2027/verification/history_10y/000630.SZ.csv",
+        "rows": 2905,
+        "start": "2015-01-05",
+        "end": "2026-12-18",
+        "last_close": 4.46
+      },
+      "600362.SS": {
+        "label": "江西铜业A",
+        "file": "/Users/xing/Projects/copper-research-2027/verification/history_10y/600362.SS.csv",
+        "rows": 2905,
+        "start": "2015-01-05",
+        "end": "2026-12-18",
+        "last_close": 29.48
+      }
+    },
+    "errors": []
+  },
+  "wind_lme_long": {
+    "ok": false,
+    "tables": [],
+    "error": "Wind general.general_query_data 失败: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  }
+}
